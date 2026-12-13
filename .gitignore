@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Audit reports
+audit-report.*
+*.report.md
+*.report.json
+
+# Java build output (sample or local experiments)
+target/
+build/
+*.class
+*.jar
+hs_err_pid*
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
